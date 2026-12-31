@@ -1,5 +1,3 @@
-2026-12-30T10:38:55Z | Dash-R2 | completed
-2026-12-30T10:50:39Z | Dash-R3 | completed
 2026-12-30T14:34:33Z | River-R1 | blocked
 2026-12-30T14:37:22Z | River-R1 | blocked
 2026-12-30T14:39:20Z | River-R1 | blocked
@@ -7,3 +5,4 @@
 2026-12-30T15:21:39Z | Dash-R4 | completed
 2026-12-31T00:36:23Z | Poly-Research-1 | completed
 2026-12-31T09:17:13Z | Poly-Research-2 | completed
+2026-12-31T09:22:24Z | River-R2 | completed
